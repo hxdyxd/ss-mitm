@@ -16,3 +16,7 @@ ss-mitm, 简单的shadowsocks中间人透明代理
 ## 缺点
 1、只能代理常用端口，HTTP(S)协议  
 2、不支持UDP代理  
+
+## 许可证
+
+本项目采用 MIT + NO CLAUDE License（MITNC-1.0），见 [LICENSE](LICENSE)。
